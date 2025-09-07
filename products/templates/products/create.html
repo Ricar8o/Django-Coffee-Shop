@@ -1,0 +1,8 @@
+TO-DO
+<form action="{% url "product_create" %}" method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">
+        Agregar
+    </button>
+</form>
