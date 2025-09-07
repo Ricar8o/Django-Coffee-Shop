@@ -1,0 +1,13 @@
+
+<h1>Lista de Carros</h1>
+<div>
+    {% for p in products %}
+        <div>
+            <div>{{ p.name }}</div>
+            <div>{{ p.price }}</div>
+            <div>{{ p.description }}</div>
+            <div>{{ p.available }}</div>
+        </div>
+        <br/>
+    {% endfor %}
+</div>
