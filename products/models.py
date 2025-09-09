@@ -9,9 +9,11 @@ class Product(models.Model):
     photo = models.ImageField(
         upload_to="logos", null=True, blank=True, verbose_name="foto"
     )
+    created_at = models.DateTimeField(auto_now_add=True, verbose_name="creado el", null=True)
 
     def __str__(self):
         return (
-            f"Nombre: {self.name}, Descripción: {self.description},"
-            f"Precio: {self.price}, Disponible: {self.available}"
+            f"Nombre: {self.name}, Descripción: {self.description}, "
+            f"Precio: {self.price}, Disponible: {self.available}, "
+            f"Creado el: {self.created_at}"
         )
