@@ -16,11 +16,7 @@ class ProductFormView(generic.FormView):
         return super().form_valid(form)
 
 
-class ProductListView(generic.TemplateView):
+class ProductListView(generic.ListView):
+    model = Product
     template_name = "products/index.html"
-
-    def get_context_data(self):
-        products = Product.objects.order_by("name")
-        return {
-            "products": products,
-        }
+    context_object_name = "products"
