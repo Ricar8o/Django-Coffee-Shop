@@ -14,3 +14,7 @@ Formularios
 form_valid
 reverse_lazy
 crsr & cross side scripting
+
+# Forms Crispy
+{{ form|crispy }} # Renders form fields using tailwind styles (Predefined)
+% crispy form  form.helper %} # Renders Form with fields and apply helper
