@@ -25,4 +25,6 @@ class CustomLoginForm(AuthenticationForm):
             'class': field_classes
         })
 
-        self.helper.add_input(Submit('submit', 'Login', css_class="rounded-sm border border-amber-600 bg-amber-600 px-12 py-3 text-sm font-medium text-white hover:bg-transparent hover:text-amber-600 focus:ring-1 focus:outline-hidden w-full")) 
+        button_classes = "rounded-sm border border-amber-600 bg-amber-600 px-12 py-3 text-sm font-medium text-white hover:bg-transparent hover:text-amber-600 focus:ring-1 focus:outline-hidden w-full my-2"
+
+        self.helper.add_input(Submit('submit', 'Iniciar Sesión', css_class=button_classes)) 
