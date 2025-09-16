@@ -39,13 +39,13 @@
 
                     <div class="my-12 border-b text-center">
                         <div
-                            class="leading-none p-2 inline-block text-sm text-white tracking-wide font-medium bg-white dark:bg-stone-700 transform translate-y-1/2">
+                            class="leading-none p-2 inline-block text-sm text-stone-900 dark:text-white tracking-wide font-medium bg-white dark:bg-stone-700 transform translate-y-1/2">
                             O regístrate con un correo electrónico
                         </div>
                     </div>
 
                     <div class="mx-auto max-w-xs">
-                        {{ form|crispy }}
+                        {% crispy form  form.helper %}
                 
                         <p class="mt-6 text-xs dark:text-white text-stone-900 text-center">
                             Al registrarte, aceptas los
