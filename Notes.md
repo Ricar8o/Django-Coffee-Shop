@@ -18,3 +18,7 @@ crsr & cross side scripting
 # Forms Crispy
 {{ form|crispy }} # Renders form fields using tailwind styles (Predefined)
 % crispy form  form.helper %} # Renders Form with fields and apply helper
+
+
+# Admin Models
+TabularInline
