@@ -14,8 +14,8 @@ class Order(models.Model):
         )
     
 class OrderProduct(models.Model):
-    order = models.ForeignKey(Order, on_delete=models.CASCADE)
-    product = models.ForeignKey(Product, on_delete=models.PROTECT)
+    order = models.ForeignKey(Order, on_delete=models.CASCADE, related_name="order_products")
+    product = models.ForeignKey(Product, on_delete=models.PROTECT, related_name="product_orders")
     quantity = models.IntegerField()
 
     def __str__(self):
