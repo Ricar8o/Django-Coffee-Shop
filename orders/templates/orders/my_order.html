@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1 class="text-3xl font-bold tracking-tight text-stone-900 dark:text-stone-50 mb-6">
+    Mi pedido
+</h1>
+
+<table class="table-auto text-stone-900 dark:text-stone-50 w-full text-left border-collapse border border-stone-800 dark:border-stone-100">
+  <thead>
+    <tr>
+      <th class="p-2">Product Name</th>
+      <th class="p-2">ProductPrice</th>
+      <th class="p-2">Quantity</th>
+      <th class="p-2">Total Price</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for order_item in order.order_products.all %}
+        <tr class="border border-stone-700 dark:border-stone-50">
+            <td class="p-2">{{ order_item.product.name }}</td>
+            <td class="p-2">${{ order_item.product.price }}</td>
+            <td class="p-2">{{ order_item.quantity }}</td>
+            <td class="p-2">${{ order_item.total_price }}</td>
+        </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% if order %}
+    {{ order.user.username }}
+    {{ order.order_date }}
+
+{% else %}
+    <p class="">
+        No tienes pedidos activos
+    </p>
+{% endif %}
+
+{% endblock content %}
