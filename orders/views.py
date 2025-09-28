@@ -1,9 +1,10 @@
 from django.views.generic import DateDetailView
+from django.contrib.auth.mixins import LoginRequiredMixin
 
 from .models import Order
 
 
-class MyOrderView(DateDetailView):
+class MyOrderView(LoginRequiredMixin, DateDetailView):
     model = Order
     template_name = "orders/my_order.html"
     context_object_name = "order"
